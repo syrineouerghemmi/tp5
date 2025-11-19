@@ -1,0 +1,1 @@
+﻿Contenu lu depuis data.txt avec succès !
